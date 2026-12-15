@@ -11,7 +11,7 @@ FinWise’s biggest growth problem is its inability to efficiently convert and r
 - **BECAUSE:** Visitors who understand the value of FinWise and can easily begin a trial are more likely to take the next step in the customer journey.
 - **MEASURED WITH:** An A/B test comparing the existing website experience against the simplified sign-up experience over 4–6 weeks. Website-to-trial conversion will be the primary metric, with trial quality, trial-to-paid conversion, and acquisition cost as secondary and guardrail metrics.
 
-_Working notes: Evidence: Low trial-to-paid conversion: Only 2% of customers who begin a trial convert to paying customers, suggesting FinWise is struggling to demonstrate enough value during the trial experience to motivate users to upgrade.
+Working notes: Evidence: Low trial-to-paid conversion: Only 2% of customers who begin a trial convert to paying customers, suggesting FinWise is struggling to demonstrate enough value during the trial experience to motivate users to upgrade.
 
 High customer churn: Only 40% of paid customers are retained after one year, meaning 60% churn. This suggests customers may not be experiencing enough ongoing value to justify continued subscriptions.
 
