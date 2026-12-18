@@ -8,7 +8,7 @@
 - **Why this stage:** FinWise generates $10M in ARR, so there is evidence that some customers find the product valuable enough to pay for it. However, only 2% of trial users convert to paid, and only 40% of paid customers remain after one year. These numbers suggest that many users may not experience FinWise’s core value early enough or find enough ongoing value to maintain a subscription.
 
 Because growth also relies heavily on paid acquisition, I would prioritize helping users reach their first cash-flow forecast and build a recurring financial review habit before making major pricing changes. I would revisit structural pricing once we have stronger evidence that activated users convert and stay.
-- **Model:** Freemium
+- **Model:** Subscription
 - **Pricing bet:** Is packaging matched to value?
 
 _____
